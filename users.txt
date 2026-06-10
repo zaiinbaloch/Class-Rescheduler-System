@@ -1,0 +1,6 @@
+admin|admin123|admin
+teacher1|pass123|teacher
+student1|pass123|student
+admin|admin123|admin
+teacher1|pass123|teacher
+student1|pass123|student
